@@ -5,26 +5,26 @@
 class Mynd < Formula
   desc "Persistent memory mcp server for ai coding agents. injects project context at se"
   homepage "https://github.com/oxHive/mynd"
-  url "https://github.com/oxHive/mynd/archive/refs/tags/v0.21.0.tar.gz"
-  sha256 "04147e0e9e1472270b7ee0996fa3f8cf774e455fba327e4243b741fa975c2cc7"
+  url "https://github.com/oxHive/mynd/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "3f05d95d7c13671d16138b0b59165ed3e55e9a9ffd96f3e544fa57f8090eea77"
   license "AGPL-3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/oxHive/mynd/releases/download/v0.21.0/mynd-0.21.0-darwin-arm64.tar.gz"
-      sha256 "9edcbb32745c2e622f0b56919a644c6687703f94c438f7102a32418135014285"
+      url "https://github.com/oxHive/mynd/releases/download/v0.22.0/mynd-0.22.0-darwin-arm64.tar.gz"
+      sha256 "0d0b152bbe197102c7b0ec6c1a09cbc9d3d493b4472f519e69de004b617c7b40"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/oxHive/mynd/releases/download/v0.21.0/mynd-0.21.0-linux-amd64.tar.gz"
-      sha256 "c7b0a936715beee109d7a18c1cc01fe7564978c81aae10191e4fba5788f24dba"
+      url "https://github.com/oxHive/mynd/releases/download/v0.22.0/mynd-0.22.0-linux-amd64.tar.gz"
+      sha256 "0ffb72c58a12cd43bb989ffa1ba60cca8a4063ff2958c9a30e0c2f9c474125e2"
     end
 
     on_arm do
-      url "https://github.com/oxHive/mynd/releases/download/v0.21.0/mynd-0.21.0-linux-arm64.tar.gz"
-      sha256 "3506bdfd5637353216679f063029411f4e433e466bd284d656fce9dbb09234e4"
+      url "https://github.com/oxHive/mynd/releases/download/v0.22.0/mynd-0.22.0-linux-arm64.tar.gz"
+      sha256 "8ae143ef49ba4a66ca955875deeb64f479551b46e5d0d12a89058a8823932b96"
     end
   end
 
